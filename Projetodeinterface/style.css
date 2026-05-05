@@ -1,0 +1,56 @@
+/*Comentário*/
+body {
+    background-color: aquamarine;
+    margin: 20px auto;
+}
+h1, h2, h3 ,h4, h5, h6 {
+    text-align: center;
+}
+p{
+    color: rgb(121, 29, 208);
+}
+/*Construção do menu*/
+#bodyindex{
+    background-color: azure;
+    text-align: left;
+    border-width: 10px;
+    margin: 20px auto;
+    border: blue 1px solid;
+}
+.menu {
+    list-style: none;
+    border: 1px solid black;
+    float: left;
+}
+.menu li {
+    position: relative;
+    float: left;
+    border-right: 1px solid brown;
+}
+.menu li a {
+    color: chocolate;
+    text-decoration: none;
+    padding: 5px 10px;
+    display: block;
+}
+.menu li a:hover{
+background:aquamarine ;
+color: black;
+box-shadow: 5px 10px 3px yellow;
+text-shadow: 3px 2px 1px blueviolet;
+}
+.menu li ul {
+position: absolute;
+top: 25px;
+left: 0px;
+background-color: aquamarine;
+display: none;
+}
+.menu li:hover ul {
+display: block;
+}
+.menu li ul li {
+    border: 1px solid brown;
+    display: block;
+    width: 100px;
+}

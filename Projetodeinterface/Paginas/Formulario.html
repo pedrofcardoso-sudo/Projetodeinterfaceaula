@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="StyleSheet" type="text/css" href="../style.css"/>
+    <link rel="icon" type="image/png" href="../Icones/token_45dp_8B1A10_FILL0_wght400_GRAD0_opsz48.png"/>
+</head>
+<body">
+    <h2>Formulário</h2>
+    <form action="Formulario.html" method="post">
+<p>Nome: <input type="text" name="Nome" placeholder="Digite seu nome" size="50"></p>
+
+<p>Telefone:<input type="tel" placeholder="00000000000" maxlength="11"></p>
+    <p>Data de Nacimento: <input type="date"/></p>
+
+    <p>Senhas: <input type="password" maxlength="16"/></p>
+
+    <p>Email: <input type="email"/></p>
+
+    <p>Idade: <input type="number"/></p>
+
+    <p>Comentários:</p>
+    <textarea rows="20" cols="20"></textarea>
+    
+    <!--Estrutura de Seleção-->
+    <p>Time de Futebol</p>
+    <select>
+        <option></option>
+        <option value="Flamengo">Flamengo</option>
+        <option value="Vasco">Vasco</option>
+        <option value="Fluminense">Fluminense</option>
+    </select>
+    <!--Estrutura de Opção-->
+    <p>Naturalidade:
+<input type="radio" name="Estados" value="DF"/>DF
+<input type="radio" name="Estados" value="GO"/>GO
+<input type="radio" name="Estados" value="MG"/>MG
+<input type="radio" name="Estados" value="SP"/>SP
+    </p>
+    <!--Checkbox e Envio-->
+    <br />
+    <input type="checkbox" name="Termos" value="Aceito"/>Aceito os termos
+    <br />
+    <input type="checkbox" name="" value="Aceito"/>Aceito o contrato devido
+    <br />
+    <br />
+    <input type="reset" name=""/>
+    <input type="submit" name=""/>
+
+    <button>Ativar</button>
+    </form>
+    <br />
+    <br />
+   
+    <!--Fieldset-->
+    <fieldset>
+        <legend align="center">Formulário Padrão</legend>
+        <label>Nome: <input type="text"></label>
+        <br />
+        <label>Idade: <input type="number"></label>
+    </fieldset>        
+</body>
+</html>
